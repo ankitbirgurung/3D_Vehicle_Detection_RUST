@@ -1,0 +1,22 @@
+[package]
+name = "urbanomnidetect-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+eframe = { version = "0.30", features = ["default", "accesskit"] }
+egui = "0.30"
+image = { version = "0.25", features = ["png", "jpeg"] }
+ndarray = "0.16"
+ort = { version = "2.0.0-rc.15", features = ["directml", "cuda"] }
+parking_lot = "0.12"
+
+xcap = "0.7"
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_HiDpi",
+    "Win32_System_Threading",
+    "Win32_Graphics_Gdi",
+] }
